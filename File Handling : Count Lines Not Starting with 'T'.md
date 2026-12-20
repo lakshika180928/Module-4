@@ -29,7 +29,9 @@ The sun was bright.
 A bird sang.
 Time passed slowly.
 Night came.
+```
 OUTPUT
+```
 2
 ```
 ## Result
